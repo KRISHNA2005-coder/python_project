@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "username": "krishna",
+      "password": "krishna",
+      "join_date": "2025-11-25 20:46"
+    },
+    {
+      "username": "Manya",
+      "password": "Manya123",
+      "join_date": "2025-11-26 09:19"
+    },
+    {
+      "username": "lohitaksh",
+      "password": "lohitaksh123",
+      "join_date": "2025-11-26 09:25"
+    },
+    {
+      "username": "hehe",
+      "password": "hehe123",
+      "join_date": "2025-11-27 09:36"
+    }
+  ],
+  "posts": [
+    {
+      "id": "P00002",
+      "title": "java",
+      "content": "Java is a high-level, object-oriented programming language used to build mobile apps, websites, desktop software, and enterprise systems.",
+      "category": "It follows the principle \u201cWrite Once, Run Anywhere (WORA)\u201d, which means your code can run on any device that has the Java Virtual Machine (JVM).",
+      "date": "2025-11-26",
+      "author": "Manya"
+    },
+    {
+      "id": "P00001",
+      "title": "python",
+      "content": "Python is a high-level, simple, and powerful programming language used everywhere \u2014 web development",
+      "category": "coding",
+      "date": "2025-11-26",
+      "author": "lohitaksh"
+    },
+    {
+      "id": "P00003",
+      "title": "list",
+      "content": "A list in Python is a collection used to store multiple items in a single variable.Lists are ordered, changeable (mutable), and allow duplicate values.",
+      "category": "coding",
+      "date": "2025-11-26",
+      "author": "lohitaksh"
+    },
+    {
+      "id": "P00004",
+      "title": "tuple",
+      "content": "A tuple in Python is a collection used to store multiple items in a single variable.Unlike lists, tuples are immutable, meaning you cannot change, add, or remove items after creation.",
+      "category": "coding",
+      "date": "2025-11-26",
+      "author": "Manya"
+    },
+    {
+      "id": "P00005",
+      "title": "rafel",
+      "content": "The Rafale is a highly advanced multi-role fighter aircraft developed by France\u2019s Dassault Aviation. Known for its exceptional speed, agility, and powerful weapon systems, the Rafale can perform air-to-air combat,ground attacks, reconnaissance, and nuclear missions with equal efficiency",
+      "category": "plane",
+      "date": "2025-11-26",
+      "author": "Manya"
+    },
+    {
+      "id": "P00006",
+      "title": "khuch bhi",
+      "content": "fhjtjhgfgnwtyju",
+      "category": "horror",
+      "date": "2025-11-27",
+      "author": "hehe"
+    }
+  ],
+  "comments": []
+}
